@@ -12,4 +12,4 @@ Key questions:
 Does adding DWD precipitation data improve forecast skill?
 How much lead time and error reduction can we achieve on 2017-style flood dynamics?
 
-Outputs: metrics (e.g., MAE/RMSE), plots, and a simple, reproducible framework for early-warning prototyping.
+Outputs: metrics, plots, and a simple, reproducible framework for early-warning prototyping.
